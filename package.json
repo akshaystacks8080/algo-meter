@@ -1,0 +1,48 @@
+{
+    "name": "complexity-proof",
+    "version": "0.1.0",
+    "description": "Static Big-O inference from JavaScript source (AST-only). Never executes your code.",
+    "keywords": [
+        "big-o",
+        "complexity",
+        "static-analysis",
+        "ast",
+        "algorithms"
+    ],
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/example/complexity-proof"
+    },
+    "main": "dist/index.js",
+    "module": "dist/index.mjs",
+    "types": "dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.mjs",
+            "require": "./dist/index.js"
+        }
+    },
+    "files": [
+        "dist"
+    ],
+    "scripts": {
+        "build": "tsup",
+        "test": "vitest run",
+        "test:watch": "vitest"
+    },
+    "dependencies": {
+        "acorn": "^8.14.0",
+        "acorn-walk": "^8.3.0"
+    },
+    "devDependencies": {
+        "@types/node": "^22.0.0",
+        "tsup": "^8.3.5",
+        "typescript": "^5.6.0",
+        "vitest": "^2.1.0"
+    },
+    "engines": {
+        "node": ">=18"
+    }
+}
